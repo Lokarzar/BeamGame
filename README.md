@@ -1,0 +1,1 @@
+BeamGame är ett spel utvecklat i C# med Windows Forms där spelare kan spela mot varandra eller mot en datorstyrd AI. Projektet innehåller även en AI-tränare som använder Q-learning för att förbättra datorns spelstrategi.
